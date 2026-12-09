@@ -1,0 +1,14 @@
+# Arquivos gerados pelo Maven
+target/
+
+# Arquivos compilados
+*.class
+
+# Configurações locais
+.vscode/
+
+# Logs
+*.log
+
+# Credenciais
+.env
